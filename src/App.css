@@ -1,0 +1,15 @@
+/* Edumitra global overrides */
+* { box-sizing: border-box; }
+
+.yellowButton {
+  background-color: #FFD60A;
+  color: #000814;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  padding: 0.375rem 1rem;
+  display: inline-block;
+}
+
+.yellowButton:hover {
+  background-color: #F7C948;
+}
